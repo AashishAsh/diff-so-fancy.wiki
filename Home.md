@@ -1,0 +1,1 @@
+https://fixingitpro.com/2019/12/02/jq-filter-with-null-null-and-string-sample-cannot-have-their-containment-checked-exit-status-5/
